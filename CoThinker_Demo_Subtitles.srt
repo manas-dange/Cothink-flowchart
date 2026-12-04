@@ -1,0 +1,168 @@
+1
+00:00:02,720 --> 00:00:06,440
+Good morning everyone. This is Manas and today I am demoing the app.
+
+2
+00:00:06,680 --> 00:00:09,240
+As founders and team leads.
+
+3
+00:00:09,241 --> 00:00:12,800
+Most of our decisions and strategy happen on mobile chat apps like WhatsApp,
+
+4
+00:00:12,801 --> 00:00:16,000
+Slack or Telegram. But mobile keyboards were designed just to punch.
+
+5
+00:00:16,200 --> 00:00:18,800
+Letters and not to think this is CoThinker,
+
+6
+00:00:18,840 --> 00:00:23,240
+an AI keyboard that acts as your executive thinking partner and productivity assistant.
+
+7
+00:00:23,560 --> 00:00:26,080
+right inside your messaging apps without switching tools.
+
+8
+00:00:26,400 --> 00:00:31,800
+Feature one: The Enhance button turning quick, messy thoughts into executive clarity.
+
+9
+00:00:32,040 --> 00:00:34,600
+When you are on the move, you rarely have time to craft a perfectly
+
+10
+00:00:34,601 --> 00:00:37,080
+structured. Message here. I have typed a quick,
+
+11
+00:00:37,120 --> 00:00:40,640
+chaotic note about our beta launch. I just tap enhance.
+
+12
+00:00:40,680 --> 00:00:43,480
+CoThinker immediately restructures the tone into clear,
+
+13
+00:00:43,481 --> 00:00:47,520
+concise executive instructions. With one tap on the green checkmark,
+
+14
+00:00:47,521 --> 00:00:50,080
+it replaces my draft and is ready to send.
+
+15
+00:00:50,120 --> 00:00:51,640
+No preamble. No fluff.
+
+16
+00:00:59,880 --> 00:01:04,400
+Second feature explaining workflows with text is slow
+
+17
+00:01:04,640 --> 00:01:08,200
+and leads to miscommunication. Teams need visuals.
+
+18
+00:01:08,380 --> 00:01:10,980
+I described our new onboarding process.
+
+19
+00:01:11,020 --> 00:01:15,660
+Enter email. Send an OTP. Route to dashboard if valid or lock the account
+
+20
+00:01:15,661 --> 00:01:19,540
+if it fails. Instead of opening a whiteboard tool like Miro or Excalidraw,
+
+21
+00:01:19,580 --> 00:01:21,980
+I simply tap flow CoThinker builds and.
+
+22
+00:01:21,860 --> 00:01:24,780
+renders an architecture flowchart directly inside the keyboard.
+
+23
+00:01:25,140 --> 00:01:29,020
+I hit insert diagram and it sends a high-resolution diagram right into the
+
+24
+00:01:29,021 --> 00:01:32,420
+chat. What used to take ten minutes now takes five seconds.
+
+25
+00:01:38,920 --> 00:01:41,960
+Next strategic decision making with the ask feature.
+
+26
+00:01:42,000 --> 00:01:45,720
+Think of this as an on demand subject matter expert right beside your thumbs.
+
+27
+00:01:45,760 --> 00:01:49,540
+I can ask high-stakes questions like choosing between freemium versus a free trial
+
+28
+00:01:49,780 --> 00:01:52,860
+with dedicated starter chips like key strategy pros and cons,
+
+29
+00:01:52,861 --> 00:01:55,740
+or a concise, quick message. It cuts through the noise.
+
+30
+00:01:56,100 --> 00:01:59,660
+Notice how the most critical takeaway. Is highlighted in a pastel card at the
+
+31
+00:01:59,661 --> 00:02:04,020
+top, followed by clean, actionable insights without messy formatting or asterisks.
+
+32
+00:02:08,620 --> 00:02:10,640
+For thinking out loud. Tap live voice.
+
+33
+00:02:10,641 --> 00:02:12,920
+You can speak your thoughts. Turn by turn. Go.
+
+34
+00:02:12,960 --> 00:02:15,800
+Thinker challenges your assumptions and even speaks back to pressure.
+
+35
+00:02:15,801 --> 00:02:18,360
+Test your logic. Once you reach an agreement,
+
+36
+00:02:18,361 --> 00:02:23,000
+just tap Wrap Up & Conclude. It synthesizes the entire discussion into clear next
+
+37
+00:02:23,001 --> 00:02:26,600
+steps. And inserts the final decision directly into your team chat.
+
+38
+00:02:28,200 --> 00:02:31,600
+And for every day, typing everything you expect is built in,
+
+39
+00:02:31,601 --> 00:02:33,920
+including a categorized native emoji board.
+
+40
+00:02:34,400 --> 00:02:36,960
+And a dynamic status bar that never blocks your buttons.
+
+41
+00:02:37,160 --> 00:02:41,280
+CoThinker turns your keyboard from an input method into a strategic thinking tool.
+
+42
+00:02:41,440 --> 00:02:42,360
+Thanks for watching.
+
